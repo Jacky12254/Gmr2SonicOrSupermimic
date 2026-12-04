@@ -1,0 +1,21 @@
+# Local environments, tooling and cache
+/.agents/
+/.aws/
+/.codex/
+.vscode/
+.venv*/
+__pycache__/
+*.egg-info/
+.ruff_cache/
+.env
+.env.*
+
+# Original motion-capture assets
+/0710/
+/0714/
+
+# Local packages and training outputs
+/offline_env/
+/server_runs/
+/GR00T-WholeBodyControl/motionbricks/out/
+MUJOCO_LOG.TXT
